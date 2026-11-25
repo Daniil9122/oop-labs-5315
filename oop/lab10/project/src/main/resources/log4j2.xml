@@ -1,0 +1,1 @@
+<Configuration><Appenders><File name="file" fileName="logs/hotel.log"><PatternLayout pattern="%d %-5level [%t] %msg%n"/></File></Appenders><Loggers><Root level="${sys:hotel.level:-info}"><AppenderRef ref="file"/></Root></Loggers></Configuration>

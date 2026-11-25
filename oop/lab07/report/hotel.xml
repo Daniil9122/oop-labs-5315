@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<hotel name="Нева">
+  <room category="Стандарт" number="101" places="1" price="2800">
+    <guest from="01.10.2026" name="Смирнов Алексей Петрович" to="06.10.2026"/>
+  </room>
+  <room category="Стандарт" number="102" places="2" price="3500">
+    <guest from="03.10.2026" name="Иванова Мария Сергеевна" to="10.10.2026"/>
+  </room>
+  <room category="Стандарт" number="103" places="2" price="3500"/>
+  <room category="Улучшенный" number="201" places="2" price="4800">
+    <guest from="05.10.2026" name="Кузнецов Дмитрий Олегович" to="08.10.2026"/>
+  </room>
+  <room category="Люкс" number="301" places="2" price="9000"/>
+</hotel>

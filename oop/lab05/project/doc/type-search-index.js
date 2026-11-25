@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ru.leti.lab5","l":"DuplicateRoomException"},{"p":"ru.leti.lab5","l":"HotelForm"},{"p":"ru.leti.lab5","l":"StayPeriodException"}];updateSearchResults();

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<hotel name="Нева">
+  <room category="Стандарт" number="101" places="1" price="3100">
+    <guest from="01.10.2026" name="Алексей Смирнов" to="06.10.2026"/>
+  </room>
+  <room category="Люкс" number="301" places="2" price="9000"/>
+</hotel>
